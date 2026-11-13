@@ -3,7 +3,7 @@
   "name": "Claude Provider",
   "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": [
@@ -29,18 +29,21 @@
     "prompt_note": {
       "type": "info",
       "label": "システムプロンプトについて",
+      "labelKey": "claudeProvider.settings.prompt_note.label",
       "i18nKey": "claudeProvider.promptNote",
       "collapsible": false
     },
     "api_key": {
       "type": "secret",
       "label": "API キー（Anthropic）",
+      "labelKey": "claudeProvider.settings.api_key.label",
       "default": "",
       "placeholder": "sk-ant-..."
     },
     "model": {
       "type": "select",
       "label": "既定のモデル",
+      "labelKey": "claudeProvider.settings.model.label",
       "default": "claude-opus-5-5",
       "optionsFrom": {
         "api": "ai-provider:claude.models",
@@ -49,22 +52,27 @@
         "label": "label"
       },
       "placeholder": "claude-opus-5-5",
-      "description": "API キーを保存すると一覧を取得する（↻ で再取得、✎ で手入力）。ai-chat のパネルで選び直したモデルはパネル側に記憶される"
+      "description": "API キーを保存すると一覧を取得する（↻ で再取得、✎ で手入力）。ai-chat のパネルで選び直したモデルはパネル側に記憶される",
+      "descriptionKey": "claudeProvider.settings.model.description"
     },
     "max_tokens": {
       "type": "number",
       "label": "最大出力トークン数（max_tokens）",
+      "labelKey": "claudeProvider.settings.max_tokens.label",
       "default": 16000
     },
     "base_url": {
       "type": "string",
       "label": "ベース URL",
+      "labelKey": "claudeProvider.settings.base_url.label",
       "default": "https://api.anthropic.com",
-      "description": "通常は変更不要。Anthropic 互換のゲートウェイやプロキシを使う場合に変更する"
+      "description": "通常は変更不要。Anthropic 互換のゲートウェイやプロキシを使う場合に変更する",
+      "descriptionKey": "claudeProvider.settings.base_url.description"
     },
     "api_version": {
       "type": "string",
       "label": "anthropic-version ヘッダー",
+      "labelKey": "claudeProvider.settings.api_version.label",
       "default": "2026-10-21"
     }
   }

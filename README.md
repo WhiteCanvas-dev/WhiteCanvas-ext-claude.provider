@@ -19,15 +19,15 @@ Lets AI Chat talk to Claude through Anthropic's API. Install it together with AI
 
 ## Settings
 
-Change these under Settings → Extension → Claude Provider. The labels are shown in Japanese.
+Change these under Settings → Extension → Claude Provider.
 
 | Setting | What it controls | Default |
 |---|---|---|
-| API key (API キー（Anthropic）) | Your Anthropic API key. Shown masked | Empty |
-| Default model (既定のモデル) | The model AI Chat uses unless you pick another in the panel. The list is fetched after you save the API key; ↻ fetches it again, ✎ lets you type a model ID | `claude-opus-5-5` |
-| Max output tokens (最大出力トークン数（max_tokens）) | The longest answer Claude may write at once | 16000 |
-| Base URL (ベース URL) | Change only to use an Anthropic-compatible gateway or proxy | `https://api.anthropic.com` |
-| anthropic-version header (anthropic-version ヘッダー) | The API version sent with each request | `2026-10-21` |
+| API key (Anthropic) | Your Anthropic API key. Shown masked | Empty |
+| Default model | The model AI Chat uses unless you pick another in the panel. The list is fetched after you save the API key; ↻ fetches it again, ✎ lets you type a model ID | `claude-opus-5-5` |
+| Max output tokens (max_tokens) | The longest answer Claude may write at once | 16000 |
+| Base URL | Change only to use an Anthropic-compatible gateway or proxy | `https://api.anthropic.com` |
+| anthropic-version header | The API version sent with each request | `2026-10-21` |
 
 The instructions sent to the AI (system prompt) are not set here. They are shared by all providers and set in AI Chat.
 

@@ -4,5 +4,13 @@
   "claudeProvider.httpError": "Anthropic API error (HTTP {status}): {message}",
   "claudeProvider.streamError": "Anthropic API stream error: {message}",
   "claudeProvider.refused": "The response was declined for safety reasons ({category}){explanation}",
-  "claudeProvider.promptNote": "The instructions sent to the AI (system prompt) are shared by all providers and configured in AI Chat (Settings → Extension → AI Chat: default prompt and additions). This provider only converts those instructions and the conversation into this API's format; it has no prompt of its own."
+  "claudeProvider.promptNote": "The instructions sent to the AI (system prompt) are shared by all providers and configured in AI Chat (Settings → Extension → AI Chat: default prompt and additions). This provider only converts those instructions and the conversation into this API's format; it has no prompt of its own.",
+  "claudeProvider.settings.prompt_note.label": "About the system prompt",
+  "claudeProvider.settings.api_key.label": "API key (Anthropic)",
+  "claudeProvider.settings.model.label": "Default model",
+  "claudeProvider.settings.model.description": "The list is fetched once the API key is saved (↻ to refetch, ✎ to type it in). A model chosen in the ai-chat panel is remembered by the panel",
+  "claudeProvider.settings.max_tokens.label": "Max output tokens (max_tokens)",
+  "claudeProvider.settings.base_url.label": "Base URL",
+  "claudeProvider.settings.base_url.description": "Usually no need to change. Change it when using an Anthropic-compatible gateway or proxy",
+  "claudeProvider.settings.api_version.label": "anthropic-version header"
 }
