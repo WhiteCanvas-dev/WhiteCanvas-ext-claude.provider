@@ -12,5 +12,6 @@
   "claudeProvider.settings.max_tokens.label": "Max output tokens (max_tokens)",
   "claudeProvider.settings.base_url.label": "Base URL",
   "claudeProvider.settings.base_url.description": "Usually no need to change. Change it when using an Anthropic-compatible gateway or proxy",
-  "claudeProvider.settings.api_version.label": "anthropic-version header"
+  "claudeProvider.settings.api_version.label": "anthropic-version header",
+  "claudeProvider.manifest.description": "Provides the Anthropic Messages API (Claude) to ai-chat. Supports streaming, tool calls, and image input."
 }
