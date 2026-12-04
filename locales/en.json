@@ -13,5 +13,5 @@
   "claudeProvider.settings.base_url.label": "Base URL",
   "claudeProvider.settings.base_url.description": "Usually no need to change. Change it when using an Anthropic-compatible gateway or proxy",
   "claudeProvider.settings.api_version.label": "anthropic-version header",
-  "claudeProvider.manifest.description": "Provides the Anthropic Messages API (Claude) to ai-chat. Supports streaming, tool calls, and image input."
+  "claudeProvider.manifest.description": "Connects AI Chat to Claude (Anthropic). Needs an API key."
 }

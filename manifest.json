@@ -1,10 +1,10 @@
 {
   "id": "claude.provider",
   "name": "Claude Provider",
-  "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。",
+  "description": "AI Chat を Claude（Anthropic）につなぎます。API キーが要ります。",
   "descriptionKey": "claudeProvider.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": [
